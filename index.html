@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSV Order Manager</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Simple fade-in animation for modals */
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .modal-bg {
+        animation: fadeIn 0.2s ease-out;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50">
+    <div id="app-container" class="container mx-auto p-4 sm:p-6 lg:p-8 font-sans">
+      <!-- Header will be rendered here by JS -->
+      <header id="header-container"></header>
+
+      <main class="mt-8">
+        <!-- Tabs will be rendered here by JS -->
+        <div id="tabs-container"></div>
+        <div class="mt-6">
+          <!-- CSV Viewer will be rendered here by JS -->
+          <div id="csv-viewer-container"></div>
+          <!-- Main content area for different views -->
+          <div id="content-container" class="mt-6"></div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Modals (initially hidden) -->
+    <div id="edit-order-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 flex justify-center items-center p-4 hidden modal-bg">
+      <!-- Edit Order Modal content will be injected here -->
+    </div>
+    <div id="edit-product-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 flex justify-center items-center p-4 hidden modal-bg">
+      <!-- Edit Product Modal content will be injected here -->
+    </div>
+    <div id="edit-customer-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 flex justify-center items-center p-4 hidden modal-bg">
+      <!-- Edit Customer Modal content will be injected here -->
+    </div>
+
+    <script type="module" src="./index.js"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
